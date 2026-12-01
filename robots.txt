@@ -12,3 +12,6 @@ Disallow: /fishy-rules/review/
 Disallow: /pack-rules/review/
 Disallow: /hatchling/review/
 Disallow: /rollday/review/
+Disallow: /sudoku/review/
+Disallow: /blockpuzzle/review/
+Disallow: /mahjong/review/
