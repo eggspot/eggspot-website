@@ -1,2 +1,4 @@
 exclude:
   - README.md
+  - games
+  - games-preview

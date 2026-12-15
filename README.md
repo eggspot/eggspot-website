@@ -65,3 +65,10 @@ Rules:
    ads serve at a limited rate.
 
 Apps without ads (Lên Chùa) still get the same folder, so every listing follows one pattern.
+
+## Hidden: the Games page
+
+`/games/` (the browser games) and `/games-preview/` stay in the repo but are not published: `_config.yml`
+excludes them, so their URLs return 404. To show them again, remove both lines from `exclude` and add
+`<li class="mt-4 hover:text-brand"> <a href="/games" class="menu-link">Games</a> </li>` back to the menu
+after the Templates item (and drop the `noindex` meta tag from the pages under `/games/`).
