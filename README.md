@@ -72,3 +72,11 @@ Apps without ads (Lên Chùa) still get the same folder, so every listing follow
 excludes them, so their URLs return 404. To show them again, remove both lines from `exclude` and add
 `<li class="mt-4 hover:text-brand"> <a href="/games" class="menu-link">Games</a> </li>` back to the menu
 after the Templates item (and drop the `noindex` meta tag from the pages under `/games/`).
+
+## Universal links: `/.well-known/apple-app-site-association`
+
+The Apple app-site-association file lets an installed app open eggspot.app links (today: Plumjot's
+`/plumjot/start/<slug>/`). Jekyll skips dot folders, so `_config.yml` lists `.well-known` under `include`.
+Keep it valid JSON with no extension; add another app as a new entry in `applinks.details` and never
+remove existing ones. Apple's CDN (`https://app-site-association.cdn-apple.com/a/v1/eggspot.app`) can take
+up to a day to pick up a change.
