@@ -1,3 +1,5 @@
+include:
+  - .well-known
 exclude:
   - README.md
   - games
