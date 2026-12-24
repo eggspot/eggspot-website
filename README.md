@@ -23,7 +23,9 @@ TriPeaks and Pyramid Solitaire: Big Cards), `/mahjong/`, `/sudoku/`, `/blockpuzz
 Solitaire: Big Tiles, Sudoku: Big Numbers, Block Puzzle: Big Blocks and Harvest Fair: Big Merge), `/pagoda/` (Lên Chùa / Pagoda Prayer), `/hatchling/` (Hatchling Clash), `/pack-rules/` (Pack Rules) and
 `/thousand-skies/` (Thousand Skies: 99 Heroes), `/hatch-rush/` (Hatch Rush), `/tippy-raft/` (Tippy Raft),
 `/push-line/` (Push Line), `/fishy-rules/` (Fishy Rules), `/egg-belt/` (Egg Belt), `/hen-pens/` (Hen Pens),
-`/nest-guard/` (Nest Guard), `/offline-games-99/` (99 Offline Games), `/math-zoo/` (Math Zoo), `/nestfield-farm/` (Nestfield Farm), `/rollday/` (Rollday: Film Camera) and `/velvet-lounge/` (Velvet Lounge: Casino Slots).
+`/nest-guard/` (Nest Guard), `/offline-games-99/` (99 Offline Games), `/math-zoo/` (Math Zoo), `/nestfield-farm/` (Nestfield Farm), `/rollday/` (Rollday: Film Camera), `/velvet-lounge/` (Velvet Lounge: Casino Slots) and
+`/first-billion/` (First Billion: Dice Board Game; its privacy, support, terms and account deletion pages are served by
+`game-studio.eggspot.app/first-billion/`, where its players' accounts are).
 
 ## app-ads.txt
 
