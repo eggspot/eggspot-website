@@ -17,3 +17,4 @@ Disallow: /blockpuzzle/review/
 Disallow: /mahjong/review/
 Disallow: /petal-peaks/review/
 Disallow: /wordwick/review/
+Disallow: /klondike/review/
